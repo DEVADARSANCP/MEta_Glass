@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MetaLens Dark Theme — Purple Glow Palette -->
+
+    <!-- Purple family -->
+    <color name="purple_glow">#FFBB86FC</color>
+    <color name="purple_medium">#FF9C5CF7</color>
+    <color name="purple_deep">#FF7B2FDB</color>
+    <color name="purple_dark">#FF3700B3</color>
+    <color name="purple_soft">#FFD0BCFF</color>
+    <color name="purple_subtle">#FFE8DEF8</color>
+
+    <!-- Blacks -->
+    <color name="black">#FF000000</color>
+    <color name="black_deep">#FF0A0A0F</color>
+    <color name="black_surface">#FF121218</color>
+    <color name="black_elevated">#FF1C1C24</color>
+
+    <!-- Whites -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_text">#FFF0F0F5</color>
+    <color name="white_muted">#FFB0B0C0</color>
+
+    <!-- App icon background -->
+    <color name="ic_launcher_background">#FF000000</color>
+</resources>

@@ -1,0 +1,90 @@
+============================================
+  HOW TO CHANGE THE MetaGLass AI APP LOGO
+============================================
+
+Your new logo file: new_logo.png (located in this folder)
+
+There are TWO ways to change the app launcher icon:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  METHOD 1: Using Android Studio (Recommended)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open the project in Android Studio
+
+2. Right-click on the "res" folder:
+   app/src/main/res/
+
+3. Select: New → Image Asset
+
+4. In the Image Asset Studio dialog:
+   - Icon Type: Select "Launcher Icons (Adaptive & Legacy)"
+   - Name: Keep it as "ic_launcher"
+   - Foreground Layer:
+     → Source Asset: Click the folder icon and browse to:
+       c:\001WorkSpace\code\buildathon\new_images\new_logo.png
+     → Scaling: Adjust the slider so the logo looks good
+     → Shape: Choose "Circle" or "Square" based on your preference
+   - Background Layer:
+     → Choose a solid color (black #000000 or dark #0A0A0F to match your app theme)
+
+5. Click "Next" → then "Finish"
+   (It will ask to overwrite existing files — click Yes/OK)
+
+6. Done! The logo is automatically generated for all screen densities.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  METHOD 2: Manual File Replacement
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The launcher icon files are located in these folders:
+
+  app/src/main/res/mipmap-mdpi/        (48x48 px)
+  app/src/main/res/mipmap-hdpi/        (72x72 px)
+  app/src/main/res/mipmap-xhdpi/       (96x96 px)
+  app/src/main/res/mipmap-xxhdpi/      (144x144 px)
+  app/src/main/res/mipmap-xxxhdpi/     (192x192 px)
+
+Steps:
+1. Resize your new_logo.png to each of the sizes listed above
+   (Use any image editor: Paint, GIMP, Photoshop, or online tools)
+
+2. Save each resized image as "ic_launcher.png"
+
+3. Replace the existing ic_launcher.png in each mipmap folder
+   with your resized version
+
+4. If you also have round icons (ic_launcher_round.png),
+   create round versions and replace those too
+
+5. Clean and rebuild the project:
+   - In Android Studio: Build → Clean Project, then Build → Rebuild Project
+   - Or via terminal: .\gradlew clean assembleDebug
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDITIONAL: Changing the Adaptive Icon
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Modern Android uses "Adaptive Icons" with foreground + background layers.
+The config files are at:
+
+  app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+  app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+
+These XML files reference:
+  - @drawable/ic_launcher_foreground  (the logo itself)
+  - @drawable/ic_launcher_background  (the background color/image)
+
+To update the foreground:
+1. Place your logo PNG as ic_launcher_foreground.png in the drawable folders
+   OR use Android Studio's Image Asset Studio (Method 1 above) which handles this automatically
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Method 1 (Image Asset Studio) is MUCH easier and handles everything for you
+- Make sure your logo has a transparent background for best results
+- After changing the icon, uninstall the app from your device/emulator
+  and reinstall it — Android sometimes caches old icons
+- If the icon doesn't update, try: Build → Clean Project → Rebuild

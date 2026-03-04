@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MetaGLass</string>
+
+    <string name="home_title">MetaGLass AI</string>
+    <string name="home_subtitle">Talk to AI, take pictures, and analyze what you see through your Meta Glasses.</string>
+    <string name="home_glasses_icon_description">Smart glasses</string>
+
+    <string name="start_conversation">Start Conversation</string>
+    <string name="start_conversation_subtitle">Talk hands-free with AI</string>
+    <string name="conversation_title">Conversation</string>
+    <string name="conversation_start">Start</string>
+    <string name="conversation_speak">Speak</string>
+    <string name="conversation_stop">Stop</string>
+    <string name="conversation_start_speaking_placeholder">Start speaking...</string>
+    <string name="conversation_status_idle">Status: idle</string>
+    <string name="conversation_status_connecting">Status: connecting</string>
+    <string name="conversation_status_listening">Status: listening</string>
+    <string name="conversation_status_speaking">Status: speaking</string>
+    <string name="conversation_status_error">Status: error</string>
+    <string name="conversation_permission_needed">Microphone permission is required</string>
+    <string name="conversation_text_hint">Type a message</string>
+    <string name="conversation_send">Send</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="history_empty">No conversations yet</string>
+    <string name="history_delete_conversation">Delete conversation</string>
+    <string name="history_messages_count">%1$d messages</string>
+    <string name="history_detail_not_found">Conversation not found</string>
+
+    <string name="connect_my_glasses">Connect my glasses</string>
+    <string name="disconnect_my_glasses">Disconnect my glasses</string>
+    <string name="glasses_status_connected">Status: connected</string>
+    <string name="glasses_status_not_connected">Status: not connected</string>
+    <string name="settings_connected_devices_count">Connected devices (%1$d)</string>
+    <string name="settings_no_connected_devices">No connected devices</string>
+
+    <string name="settings_group_hardware">Hardware settings</string>
+    <string name="settings_group_ai">AI Settings</string>
+    <string name="settings_group_about">About</string>
+    <string name="settings_camera_quality_title">Camera quality</string>
+    <string name="settings_camera_quality_low_desc">Battery-optimized (360x640)</string>
+    <string name="settings_camera_quality_medium_desc">Balanced (504×896)</string>
+    <string name="settings_camera_quality_high_desc">Battery-intensive (720×1280)</string>
+    <string name="settings_openai_api_key">OpenAI API key</string>
+    <string name="settings_openai_api_key_help">Where do I find my API key?</string>
+    <string name="settings_openai_model">OpenAI Model</string>
+    <string name="settings_openai_model_gpt4o_desc">A high-capability larger, more capable and higher cost model</string>
+    <string name="settings_openai_model_gpt4omini_desc">A lightweight model optimized for cost-efficient usage</string>
+    <string name="settings_ai_personalize">Personalize</string>
+    <string name="settings_ai_personalize_subtitle">Customize system instructions</string>
+    <string name="settings_ai_personalize_title">Personalize AI</string>
+    <string name="settings_ai_personalize_module_label">Instructions for:</string>
+    <string name="settings_ai_personalize_vision">AI Picture Analysis</string>
+    <string name="settings_ai_personalize_voice">AI Conversation</string>
+    <string name="settings_ai_personalize_instructions_label">System instructions</string>
+    <string name="settings_ai_personalize_instructions_hint">Type your instructions…</string>
+    <string name="settings_ai_reset_factory">Reset to Default</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_subtitle">Tell us what to improve</string>
+    <string name="settings_feedback_dialog_title">Send feedback</string>
+    <string name="settings_feedback_hint">Share your feedback about MetaGLass AI — bugs, ideas, or suggestions…</string>
+    <string name="settings_feedback_send">Send</string>
+    <string name="settings_feedback_opening_form">Opening feedback form…</string>
+    <string name="settings_feedback_form_not_configured">Feedback form is not configured.</string>
+
+    <string name="settings_update_check_title">Update check</string>
+    <string name="settings_update_check_failed">Couldn’t check for updates. Please try again later.</string>
+    <string name="settings_update_up_to_date">You’re up to date (version %1$s).</string>
+    <string name="settings_update_available">A newer version of MetaGLass AI is available (%1$s). You’re on %2$s. Please update MetaGLass AI.</string>
+    <string name="settings_update_open_release">Open release</string>
+    <string name="settings_not_set">Not set</string>
+    <string name="settings_current">Current</string>
+    <string name="settings_selected">Selected</string>
+    <string name="settings_check_connection">Check Connection</string>
+    <string name="settings_checking_connection">Checking…</string>
+    <string name="settings_connection_ok">Connection OK</string>
+    <string name="settings_connection_failed">Connection failed</string>
+    <string name="settings_tap_to_test">Tap to test</string>
+    <string name="settings_connected_devices">Connected devices</string>
+    <string name="settings_no_devices_found">No devices found</string>
+    <string name="settings_unknown_device">Unknown device</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+    <string name="common_save">Save</string>
+
+    <string name="start_streaming">Start Streaming</string>
+    <string name="start_streaming_subtitle">See live view from glasses</string>
+    <string name="stop_streaming">Stop Streaming</string>
+    <string name="stream_title">Streaming</string>
+    <string name="live_stream">Live stream</string>
+
+    <string name="picture_analysis">Picture Analysis</string>
+    <string name="picture_analysis_subtitle">Capture a photo from your glasses</string>
+    <string name="picture_analysis_capturing">Capturing photo…</string>
+    <string name="picture_analysis_preparing">Preparing camera…</string>
+
+    <string name="picture_analysis_analyze">Analyze</string>
+    <string name="picture_analysis_analyzing">Analyzing…</string>
+    <string name="picture_analysis_result">AI Picture Analysis Result</string>
+    <string name="picture_analysis_speak">Speak</string>
+    <string name="picture_analysis_stop_speaking">Stop</string>
+
+    <string name="picture_analysis_system_instructions">Instructions for picture analysis</string>
+    <string name="conversation_system_instructions">Instructions for conversation</string>
+    <string name="voice_messages">Voice messages</string>
+    <string name="settings_feedback_form_base_url"></string>
+    <string name="settings_feedback_form_entry_feedback"></string>
+    <string name="settings_feedback_form_entry_app_version"></string>
+    <string name="settings_feedback_form_entry_android_version"></string>
+    <string name="settings_feedback_form_entry_device"></string>
+    <string name="settings_feedback_form_entry_locale_timezone"></string>
+
+    <string name="tab_gallery">Gallery</string>
+    <string name="media_gallery_title">Media Gallery</string>
+    <string name="media_gallery_empty">No media yet</string>
+    <string name="media_gallery_empty_hint">Tap + to import media from your gallery</string>
+    <string name="media_gallery_import">Import media</string>
+    <string name="media_gallery_select_all">Select all</string>
+    <string name="media_gallery_clear_selection">Clear selection</string>
+    <string name="media_gallery_selected_count">%1$d selected</string>
+    <string name="media_gallery_upload_to_cloud">Upload to cloud</string>
+    <string name="media_gallery_auto_tag">Auto-tag with AI</string>
+    <string name="media_gallery_tagging_done">Tagging complete</string>
+    <string name="media_gallery_delete">Delete selected</string>
+    <string name="media_gallery_api_key_needed">Please set your API key in Settings first</string>
+
+</resources>
